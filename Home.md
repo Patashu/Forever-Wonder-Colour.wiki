@@ -89,12 +89,6 @@ LAYER 0:`
 FWCPuzzleEnd
 ```
 
-# hard ending by Slabdrill
-
-```
-FWCPuzzleStart: hard ending by Slabdrill`{"door_depths":"2,1","layers":1,"level_author":"Slabdrill","level_name":"hard ending","level_replay":"hard ending$mturn=92$dssasaawwdwddsdsawwassdwsssaawdsdwaaawwdwdddsaaaassdwsaawwdddsawaawddddasaswwddsassaawwasass","map_x_max":13,"map_y_max":7,"target_sky":"19011a"}`LAYER 0:`01,01,01,01,01,01,01,01,01,01,01,01,01,01`01,01,01,01,01,01,01,01,01,01,11,01,01,01`01,01,01,01,-1,-1,01,01,-1,-1,02,-1,-1,01`01,01,01,-1,-1,-1,01,01,-1,-1,04,-1,-1,01`01,-1,-1,04,-1,05,-1,11,-1,-1,05,-1,-1,01`01,01,01,-1,01,01,16,16,-1,-1,-1,-1,-1,01`01,01,01,03,01,01,01,01,-1,-1,-1,-1,-1,01`01,01,01,01,01,01,01,01,01,01,01,01,01,01`FWCPuzzleEnd
-```
-
 # Question Mark by Slabdrill
 
 ```
@@ -111,4 +105,10 @@ FWCPuzzleStart: State Counter by Slabdrill`{"door_depths":"5","layers":2,"level_
 
 ```
 FWCPuzzleStart: State Counter [VAR1] by Slabdrill`{"door_depths":"4","layers":2,"level_author":"Slabdrill","level_name":"State Counter [VAR1]","level_replay":"State Counter [VAR1]$mturn=38$addsdawwwsssdaawadwdsaadwwdsdawasssddw","map_x_max":5,"map_y_max":5,"target_sky":"19011a"}`LAYER 0:`01,01,01,01,01,01`01,-1,-1,-1,-1,01`01,05,-1,-1,-1,01`01,-1,02,-1,05,01`01,01,-1,-1,-1,03`01,01,01,01,01,01``LAYER 1:`-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,11`-1,-1,-1,-1,-1,-1`FWCPuzzleEnd
+```
+
+# hard ending by Slabdrill
+
+```
+FWCPuzzleStart: hard ending by Slabdrill`{"door_depths":"2,1","layers":1,"level_author":"Slabdrill","level_name":"hard ending","level_replay":"hard ending$mturn=92$dssasaawwdwddsdsawwassdwsssaawdsdwaaawwdwdddsaaaassdwsaawwdddsawaawddddasaswwddsassaawwasass","map_x_max":13,"map_y_max":7,"target_sky":"19011a"}`LAYER 0:`01,01,01,01,01,01,01,01,01,01,01,01,01,01`01,01,01,01,01,01,01,01,01,01,11,01,01,01`01,01,01,01,-1,-1,01,01,-1,-1,02,-1,-1,01`01,01,01,-1,-1,-1,01,01,-1,-1,04,-1,-1,01`01,-1,-1,04,-1,05,-1,11,-1,-1,05,-1,-1,01`01,01,01,-1,01,01,16,16,-1,-1,-1,-1,-1,01`01,01,01,03,01,01,01,01,-1,-1,-1,-1,-1,01`01,01,01,01,01,01,01,01,01,01,01,01,01,01`FWCPuzzleEnd
 ```
