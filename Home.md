@@ -103,8 +103,12 @@ FWCPuzzleStart: Question Mark by Slabdrill`{"door_depths":"","layers":1,"level_a
 
 # State Counter by Slabdrill
 
+```
 FWCPuzzleStart: State Counter by Slabdrill`{"door_depths":"5","layers":2,"level_author":"Slabdrill","level_name":"State Counter","level_replay":"State Counter$mturn=42$wwadsssddawwwdassawwddasssawaddwdawasssddw","map_x_max":5,"map_y_max":5,"target_sky":"19011a"}`LAYER 0:`01,01,01,01,01,01`01,-1,-1,-1,-1,01`01,05,-1,-1,-1,01`01,-1,02,-1,05,01`01,-1,-1,-1,09,11`01,01,01,01,01,01``LAYER 1:`-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,03`-1,-1,-1,-1,-1,-1`FWCPuzzleEnd
+```
 
 # State Counter [VAR1] by Slabdrill
 
+```
 FWCPuzzleStart: State Counter [VAR1] by Slabdrill`{"door_depths":"4","layers":2,"level_author":"Slabdrill","level_name":"State Counter [VAR1]","level_replay":"State Counter [VAR1]$mturn=38$addsdawwwsssdaawadwdsaadwwdsdawasssddw","map_x_max":5,"map_y_max":5,"target_sky":"19011a"}`LAYER 0:`01,01,01,01,01,01`01,-1,-1,-1,-1,01`01,05,-1,-1,-1,01`01,-1,02,-1,05,01`01,01,-1,-1,-1,03`01,01,01,01,01,01``LAYER 1:`-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,11`-1,-1,-1,-1,-1,-1`FWCPuzzleEnd
+```
