@@ -71,7 +71,7 @@ LAYER 0:`
 FWCPuzzleEnd
 ```
 
-Room 2 [Hard Mode] by Patashu & Slabdrill
+# Room 2 [Hard Mode] by Patashu & Slabdrill
 
 ```
 FWCPuzzleStart: Room 2 [Hard Mode] by Patashu & Slabdrill`
