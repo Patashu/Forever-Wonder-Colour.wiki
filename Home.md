@@ -89,6 +89,12 @@ LAYER 0:`
 FWCPuzzleEnd
 ```
 
+# Desync Middle by Slabdrill
+
+```
+FWCPuzzleStart: Desync Middle by Slabdrill`{"door_depths":"1","layers":1,"level_author":"Slabdrill","level_name":"Desync Middle","level_replay":"Desync Middle$mturn=43$asdsdwddwdasawdwaawasssdsawawwssddsddwwwwds","map_x_max":8,"map_y_max":6,"target_sky":"19011a"}`LAYER 0:`16,16,16,16,16,16,01,01,-1`16,-1,15,-1,-1,-1,-1,01,-1`16,-1,04,-1,-1,-1,05,01,-1`16,-1,02,-1,-1,-1,-1,01,-1`16,-1,04,-1,-1,-1,01,01,01`16,-1,15,-1,-1,09,11,03,01`16,16,16,16,16,16,01,01,01`FWCPuzzleEnd
+```
+
 # Question Mark by Slabdrill
 
 ```
