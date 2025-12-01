@@ -89,6 +89,12 @@ LAYER 0:`
 FWCPuzzleEnd
 ```
 
+# Question Mark by Slabdrill
+
+```
+FWCPuzzleStart: Question Mark by Slabdrill`{"door_depths":"","layers":1,"level_author":"Slabdrill","level_name":"Question Mark","level_replay":"Question Mark$mturn=60$wswdswaaasdwdddsssssaaassaadwwawddwwwaaaswaasdwddsssssaawwwa","map_x_max":2,"map_y_max":5,"target_sky":"19011a"}`LAYER 0:`18,02,03`01,01,01`01,15,01`17,17,01`-1,18,-1`-1,01,-1`FWCPuzzleEnd
+```
+
 # Back to the Past by xxuurruuii
 
 ```
@@ -105,10 +111,22 @@ LAYER 0:
 FWCPuzzleEnd
 ```
 
-# Question Mark by Slabdrill
+# Room 2 EX by xxuurruuii
 
 ```
-FWCPuzzleStart: Question Mark by Slabdrill`{"door_depths":"","layers":1,"level_author":"Slabdrill","level_name":"Question Mark","level_replay":"Question Mark$mturn=60$wswdswaaasdwdddsssssaaassaadwwawddwwwaaaswaasdwddsssssaawwwa","map_x_max":2,"map_y_max":5,"target_sky":"19011a"}`LAYER 0:`18,02,03`01,01,01`01,15,01`17,17,01`-1,18,-1`-1,01,-1`FWCPuzzleEnd
+FWCPuzzleStart: Room 2 EX by xxuurruuii`
+{"door_depths":"2,-1,1","layers":1,"level_author":"xxuurruuii","level_name":"Room 2 EX","level_replay":"Room 2 EX$mturn=22$dwwwwsdssswwwdwasaawds","map_x_max":6,"map_y_max":8,"target_sky":"19011a"}`
+LAYER 0:`
+01,01,01,01,01,01,01`
+01,-1,-1,05,-1,-1,01`
+01,-1,-1,-1,-1,-1,01`
+01,-1,-1,-1,-1,-1,01`
+01,-1,-1,-1,-1,-1,01`
+01,02,-1,07,-1,-1,01`
+01,01,01,11,01,01,01`
+-1,-1,01,03,01,-1,-1`
+-1,-1,01,01,01,-1,-1`
+FWCPuzzleEnd
 ```
 
 # State Counter by Slabdrill
