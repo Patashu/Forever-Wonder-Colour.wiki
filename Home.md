@@ -89,6 +89,22 @@ LAYER 0:`
 FWCPuzzleEnd
 ```
 
+# Back to the Past by xxuurruuii
+
+```
+FWCPuzzleStart: Back to the Past by xxuurruuii
+{"door_depths":"2,-1,1","layers":1,"level_author":"xxuurruuii","level_name":"Back to the Past","level_replay":"Back to the Past$mturn=41$ddasssdwawddawwdswdddddassdaasawssdddaaas","map_x_max":11,"map_y_max":6,"target_sky":"19011a"}
+LAYER 0:
+16,16,16,16,16,16,16,16,16,16,16,16
+16,-1,-1,-1,-1,09,-1,-1,-1,05,15,16
+16,-1,02,-1,05,09,-1,-1,-1,-1,-1,16
+16,-1,-1,-1,-1,09,-1,-1,-1,05,15,16
+16,-1,03,-1,18,09,-1,-1,-1,-1,-1,16
+16,-1,-1,-1,-1,09,-1,-1,-1,05,15,16
+16,16,16,16,16,16,16,16,16,16,16,16
+FWCPuzzleEnd
+```
+
 # Question Mark by Slabdrill
 
 ```
