@@ -71,6 +71,22 @@ LAYER 0:`
 FWCPuzzleEnd
 ```
 
+# Block Destroyer by xxuurruuii
+
+```
+FWCPuzzleStart: Block Destroyer by xxuurruuii`
+{"door_depths":"2,-1,1","layers":1,"level_author":"xxuurruuii","level_name":"Block Destroyer","level_replay":"Block Destroyer$mturn=33$swddsssdsawdddwwawaaadddsdsssawdd","map_x_max":8,"map_y_max":6,"target_sky":"19011a"}`
+LAYER 0:`
+01,01,01,01,01,01,01,01,01`
+01,02,-1,-1,18,-1,-1,03,01`
+01,04,01,-1,01,-1,04,01,01`
+01,15,01,-1,01,01,-1,01,01`
+01,01,01,-1,-1,-1,-1,01,01`
+01,01,01,-1,-1,05,-1,01,01`
+01,01,01,01,01,01,01,01,01`
+FWCPuzzleEnd
+```
+
 # Room 2 [Hard Mode] by Patashu & Slabdrill
 
 ```
