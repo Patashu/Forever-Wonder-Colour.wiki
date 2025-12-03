@@ -151,6 +151,12 @@ LAYER 0:`
 FWCPuzzleEnd
 ```
 
+# Room 3 EX by Slabdrill & Sandra53
+
+```
+FWCPuzzleStart: Room 3 EX by Slabdrill & Sandra53`{"door_depths":"1,2","layers":2,"level_author":"Slabdrill & Sandra53","level_name":"Room 3 EX","level_replay":"Room 3 EX$mturn=24$aasdsassdwdddsawwwadssaw","map_x_max":7,"map_y_max":6,"target_sky":"19011a"}`LAYER 0:`-1,01,01,01,01,01,01,01`-1,01,-1,-1,02,-1,-1,01`01,01,-1,-1,04,-1,-1,01`01,03,-1,-1,05,-1,-1,01`01,01,-1,-1,-1,-1,-1,01`-1,01,-1,-1,-1,-1,-1,01`-1,01,01,01,01,01,01,01``LAYER 1:`-1,-1,-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1,-1,-1`-1,11,-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1,-1,-1`FWCPuzzleEnd
+```
+
 # State Counter by Slabdrill
 
 ```
