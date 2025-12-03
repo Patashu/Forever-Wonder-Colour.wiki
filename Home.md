@@ -174,3 +174,9 @@ FWCPuzzleStart: State Counter [VAR1] by Slabdrill`{"door_depths":"4","layers":2,
 ```
 FWCPuzzleStart: hard ending by Slabdrill`{"door_depths":"2,1","layers":1,"level_author":"Slabdrill","level_name":"hard ending","level_replay":"hard ending$mturn=92$dssasaawwdwddsdsawwassdwsssaawdsdwaaawwdwdddsaaaassdwsaawwdddsawaawddddasaswwddsassaawwasass","map_x_max":13,"map_y_max":7,"target_sky":"19011a"}`LAYER 0:`01,01,01,01,01,01,01,01,01,01,01,01,01,01`01,01,01,01,01,01,01,01,01,01,11,01,01,01`01,01,01,01,-1,-1,01,01,-1,-1,02,-1,-1,01`01,01,01,-1,-1,-1,01,01,-1,-1,04,-1,-1,01`01,-1,-1,04,-1,05,-1,11,-1,-1,05,-1,-1,01`01,01,01,-1,01,01,16,16,-1,-1,-1,-1,-1,01`01,01,01,03,01,01,01,01,-1,-1,-1,-1,-1,01`01,01,01,01,01,01,01,01,01,01,01,01,01,01`FWCPuzzleEnd
 ```
+
+# Flowerless Wonder Colour by cl1694
+
+```
+FWCPuzzleStart: Flowerless Wonder Colour by cl1694 `{"door_depths":"2,-1,1","layers":1,"level_author":"cl1694","level_name":"Flowerless Wonder Colour","level_replay":"Flowerless Wonder Colour$mturn=144$wdwwawwwdddswddsadssssdddddwwwawsdssswwwdsdsawasasdddaaaawdddwwwasaawdwwsaaswddsadwwwwsssswwwdsdsawasasdddaaaawwwwdsddwassadddwwasasadddwwassass","map_x_max":13,"map_y_max":12,"target_sky":"19011a"}`LAYER 0:`01,01,01,01,01,01,01,01,01,01,01,01,01,01`01,-1,-1,09,-1,-1,-1,01,-1,-1,-1,-1,-1,01`01,-1,04,01,04,05,04,01,-1,-1,-1,-1,-1,01`01,-1,-1,01,-1,-1,-1,01,-1,-1,05,-1,-1,01`01,-1,-1,01,01,-1,01,01,-1,-1,-1,-1,-1,01`01,-1,04,01,01,-1,-1,09,-1,-1,07,-1,-1,01`01,04,-1,01,01,01,01,01,01,01,11,01,01,01`01,02,01,01,-1,11,01,01,-1,-1,-1,-1,-1,01`01,01,01,-1,-1,-1,01,01,-1,-1,04,-1,-1,01`01,-1,-1,04,-1,05,-1,11,-1,-1,05,-1,-1,01`01,01,01,-1,01,01,01,01,-1,-1,-1,-1,-1,01`01,01,01,03,01,01,01,01,-1,-1,-1,-1,-1,01`01,01,01,01,01,01,01,01,01,01,01,01,01,01`FWCPuzzleEnd
+```
