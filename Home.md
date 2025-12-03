@@ -71,12 +71,6 @@ LAYER 0:`
 FWCPuzzleEnd
 ```
 
-# Phasethrough by Slabdrill
-
-```
-FWCPuzzleStart: Phasethrough by Slabdrill`{"door_depths":"-1,-1","layers":2,"level_author":"Slabdrill","level_name":"Phasethrough","level_replay":"Phasethrough$mturn=37$ddwsaawdsddwsaawdawssdddwsddwaasawddw","map_x_max":5,"map_y_max":4,"target_sky":"19011a"}`LAYER 0:`01,01,01,01,01,01`01,10,01,03,-1,01`01,-1,05,04,04,01`01,02,-1,11,-1,01`01,01,01,01,01,01``LAYER 1:`-1,-1,-1,-1,-1,-1`-1,15,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1`FWCPuzzleEnd
-```
-
 # Block Destroyer by xxuurruuii
 
 ```
@@ -91,6 +85,12 @@ LAYER 0:`
 01,01,01,-1,-1,05,-1,01,01`
 01,01,01,01,01,01,01,01,01`
 FWCPuzzleEnd
+```
+
+# Phasethrough by Slabdrill
+
+```
+FWCPuzzleStart: Phasethrough by Slabdrill`{"door_depths":"-1,-1","layers":2,"level_author":"Slabdrill","level_name":"Phasethrough","level_replay":"Phasethrough$mturn=37$ddwsaawdsddwsaawdawssdddwsddwaasawddw","map_x_max":5,"map_y_max":4,"target_sky":"19011a"}`LAYER 0:`01,01,01,01,01,01`01,10,01,03,-1,01`01,-1,05,04,04,01`01,02,-1,11,-1,01`01,01,01,01,01,01``LAYER 1:`-1,-1,-1,-1,-1,-1`-1,15,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1`FWCPuzzleEnd
 ```
 
 # Room 2 [Hard Mode] by Patashu & Slabdrill
