@@ -182,3 +182,7 @@ FWCPuzzleStart: Flowerless Wonder Colour by cl1694 `{"door_depths":"2,-1,1","lay
 ```
 
 ('Featureless Wonder Colour' which also removes the one-ways is also solvable. Who needs extraneous mechanics?)
+
+# Forever Wonder Colour [Speedrun] by Patashu & Slabdrill
+
+76 inputs. Good luck!
