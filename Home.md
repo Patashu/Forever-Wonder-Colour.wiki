@@ -154,7 +154,7 @@ FWCPuzzleEnd
 # Room 3 EX by Slabdrill & Sandra53
 
 ```
-FWCPuzzleStart: Room 3 EX by Slabdrill & Sandra53`{"door_depths":"1,2","layers":2,"level_author":"Slabdrill & Sandra53","level_name":"Room 3 EX","level_replay":"Room 3 EX$mturn=24$aasdsassdwdddsawwwadssaw","map_x_max":7,"map_y_max":6,"target_sky":"19011a"}`LAYER 0:`-1,01,01,01,01,01,01,01`-1,01,-1,-1,02,-1,-1,01`01,01,-1,-1,04,-1,-1,01`01,03,-1,-1,05,-1,-1,01`01,01,-1,-1,-1,-1,-1,01`-1,01,-1,-1,-1,-1,-1,01`-1,01,01,01,01,01,01,01``LAYER 1:`-1,-1,-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1,-1,-1`-1,11,-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1,-1,-1`FWCPuzzleEnd
+FWCPuzzleStart: Room 3 EX by Slabdrill`{"door_depths":"1,1","layers":2,"level_author":"Slabdrill","level_name":"Room 3 EX","level_replay":"Room 3 EX$mturn=20$aasdsawdwdddsaadssaw","map_x_max":8,"map_y_max":6,"target_sky":"19011a"}`LAYER 0:`-1,-1,01,01,01,01,01,01,01`-1,-1,01,-1,-1,02,-1,-1,01`01,01,01,-1,-1,04,-1,-1,01`01,03,-1,-1,-1,05,-1,-1,01`01,01,01,-1,-1,-1,-1,-1,01`-1,-1,01,-1,-1,-1,-1,-1,01`-1,-1,01,01,01,01,01,01,01``LAYER 1:`-1,-1,-1,-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1,-1,-1,-1`-1,11,11,-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1,-1,-1,-1`-1,-1,-1,-1,-1,-1,-1,-1,-1`FWCPuzzleEnd
 ```
 
 # Room 3 EX Minus Blue by Green
@@ -197,7 +197,7 @@ FWCPuzzleStart: State Counter [VAR1] by Slabdrill`{"door_depths":"4","layers":2,
 # hard ending by Slabdrill
 
 ```
-FWCPuzzleStart: hard ending by Slabdrill`{"door_depths":"2,1","layers":1,"level_author":"Slabdrill","level_name":"hard ending","level_replay":"hard ending$mturn=92$dssasaawwdwddsdsawwassdwsssaawdsdwaaawwdwdddsaaaassdwsaawwdddsawaawddddasaswwddsassaawwasass","map_x_max":13,"map_y_max":7,"target_sky":"19011a"}`LAYER 0:`01,01,01,01,01,01,01,01,01,01,01,01,01,01`01,01,01,01,01,01,01,01,01,01,11,01,01,01`01,01,01,01,-1,-1,01,01,-1,-1,02,-1,-1,01`01,01,01,-1,-1,-1,01,01,-1,-1,04,-1,-1,01`01,-1,-1,04,-1,05,-1,11,-1,-1,05,-1,-1,01`01,01,01,-1,01,01,16,16,-1,-1,-1,-1,-1,01`01,01,01,03,01,01,01,01,-1,-1,-1,-1,-1,01`01,01,01,01,01,01,01,01,01,01,01,01,01,01`FWCPuzzleEnd
+FWCPuzzleStart: hard ending by Slabdrill`{"door_depths":"2,1,1","layers":1,"level_author":"Slabdrill","level_name":"hard ending","level_replay":"hard ending$mturn=92$dssasaawwdwddsdsawwassdwsssaawdsdwaaawwdwdddsaaaassdwsaawwdddsawaawddddasaswwddsassaawwasass","map_x_max":13,"map_y_max":7,"target_sky":"19011a"}`LAYER 0:`01,01,01,01,01,01,01,01,01,01,01,01,01,01`01,01,01,01,01,01,01,01,01,01,11,01,01,01`01,01,01,01,-1,-1,01,01,-1,-1,02,-1,-1,01`01,01,01,-1,-1,-1,01,01,-1,-1,04,-1,-1,01`01,-1,-1,04,-1,05,11,11,-1,-1,05,-1,-1,01`01,01,01,-1,01,01,16,16,-1,-1,-1,-1,-1,01`01,01,01,03,01,01,01,01,-1,-1,-1,-1,-1,01`01,01,01,01,01,01,01,01,01,01,01,01,01,01`FWCPuzzleEnd
 ```
 
 # Flowerless Wonder Colour by cl1694
